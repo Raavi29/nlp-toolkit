@@ -10,7 +10,7 @@ model in pure Python. It runs instantly and is fully testable.
 
 GUIDE.md shows the Keras LSTM version to use once TensorFlow is installed.
 
-Run:  python nlp/char_text_generator.py
+Run:  python char_text_generator.py
 """
 
 from __future__ import annotations

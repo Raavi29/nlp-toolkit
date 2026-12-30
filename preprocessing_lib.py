@@ -7,11 +7,11 @@ URLs/mentions/hashtags, expanding contractions, squashing repeated characters,
 tokenizing, stopword removal (keeping sentiment words like "not"), and a simple
 suffix stemmer.
 
-The brief asks you to compare NLTK and spaCy. Those need big downloads, so this
+NLTK and spaCy do the same job. Those need big downloads, so this
 library stands alone and GUIDE.md explains how each step maps to NLTK/spaCy and
 when to prefer each. Everything here is tested.
 
-Run:  python nlp/preprocessing_lib.py
+Run:  python preprocessing_lib.py
 """
 
 from __future__ import annotations

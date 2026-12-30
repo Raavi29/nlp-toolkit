@@ -1,9 +1,10 @@
 # Natural Language Processing — study guide
 
-> **Note on submission.** The NLP briefs say in bold that plagiarised or
-> AI-generated code leads to rejection (and affects the certificate/refund).
-> Nothing here was submitted for you. Use these files to learn the techniques,
-> then write your own code for any submission.
+The longer study notes for this project. Commands run from the top folder of the repo.
+
+
+> These files are for learning the techniques, not for handing in. The course does
+> not accept AI-written or copied code, so an assignment needs your own version.
 
 Seven items: the first three build the NLP foundation (and are fully built and
 tested here); the later ones move into embeddings, RNNs and transformers (guides
@@ -11,19 +12,19 @@ with runnable Keras/gensim sketches, since those need large downloads).
 
 ## Setup / run / test
 ```
-pip install -r nlp/requirements.txt
-python nlp/text_stats_analyzer.py
-python nlp/preprocessing_lib.py
-python nlp/text_classification.py
-python nlp/char_text_generator.py
-pytest nlp/tests        # 6 tests, all pass
+pip install -r requirements.txt
+python text_stats_analyzer.py
+python preprocessing_lib.py
+python text_classification.py
+python char_text_generator.py
+pytest tests        # 6 tests, all pass
 ```
 
 ## Built and tested
 
 | # | File | What it does |
 |---|------|--------------|
-| 1 | `text_stats_analyzer.py` | Regex extraction (emails, phones, URLs, hashtags, dates, currency), word/char/sentence stats, n-grams, Zipf — core Python only, as the brief requires. |
+| 1 | `text_stats_analyzer.py` | Regex extraction (emails, phones, URLs, hashtags, dates, currency), word/char/sentence stats, n-grams, Zipf — core Python only. |
 | 2 | `preprocessing_lib.py` | Reusable clean → tokenize → stopword-removal (keeps negations) → simple stemmer. |
 | 3 | `text_classification.py` | BoW vs TF-IDF, unigram vs bigram, across Naive Bayes / Logistic Regression / Linear SVM with 5-fold CV. |
 | 5 (gen) | `char_text_generator.py` | Character n-gram Markov generator with temperature sampling — a runnable stand-in for the LSTM text generator. |
@@ -36,7 +37,7 @@ pytest nlp/tests        # 6 tests, all pass
   fold (held out → out-of-vocabulary). Shuffling fixed it to ~100%. On real
   IMDB expect ~88% — clean templates are easier than real reviews.
 
-## Assignment 2 — NLTK vs spaCy (the comparison the brief wants)
+## Assignment 2 — NLTK vs spaCy
 This library stands alone, but here's how each step maps and when to pick which:
 - **Tokenizing / stopwords / stemming:** NLTK (`word_tokenize`, `PorterStemmer`,
   `stopwords`) is modular and great for teaching. Our `tokenize`/`simple_stem`
@@ -57,7 +58,7 @@ model.wv.most_similar(positive=["king", "woman"], negative=["man"])  # analogy
 GloVe vectors are pre-trained — download `glove.6B.100d.txt` and load into a
 dict. For emotion classification, average a sentence's word vectors and feed a
 classifier (or an embedding layer in Keras). `text_classification.py`'s TF-IDF
-pipeline is the baseline the brief asks you to beat with embeddings.
+pipeline is the baseline to beat with embeddings.
 
 ## Assignment 5 — RNN/LSTM (guide; generator part is built above)
 Sentiment with Keras:

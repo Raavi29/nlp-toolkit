@@ -10,7 +10,7 @@ fast, this builds a small, reproducible sentiment dataset from positive/negative
 templates; the pipeline (vectorize -> classify -> evaluate) is exactly the same
 one you'd point at IMDB by swapping in `pandas.read_csv(...)`.
 
-Run:  python nlp/text_classification.py
+Run:  python text_classification.py
 """
 
 from __future__ import annotations

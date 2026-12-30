@@ -3,14 +3,14 @@ Text Statistics Analyzer  (NLP assignment 1)
 ============================================
 
 A text-analysis tool built with core Python only (regex, collections, numpy) --
-no NLP libraries, as the brief requires. It extracts patterns (emails, phones,
+no NLP libraries. It extracts patterns (emails, phones,
 URLs, hashtags, dates, currency), computes word/character/sentence statistics,
 checks Zipf's law, and builds n-grams.
 
 The functions return plain data so they can be tested. `main()` runs them on a
 built-in sample and prints a summary.
 
-Run:  python nlp/text_stats_analyzer.py
+Run:  python text_stats_analyzer.py
 """
 
 from __future__ import annotations
