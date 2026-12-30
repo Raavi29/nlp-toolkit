@@ -8,7 +8,7 @@ tokenizing, stopword removal (keeping sentiment words like "not"), and a simple
 suffix stemmer.
 
 NLTK and spaCy do the same job. Those need big downloads, so this
-library stands alone and GUIDE.md explains how each step maps to NLTK/spaCy and
+library stands alone and docs/GUIDE.md explains how each step maps to NLTK/spaCy and
 when to prefer each. Everything here is tested.
 
 Run:  python preprocessing_lib.py
